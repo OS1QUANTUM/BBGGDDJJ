@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SonicSynth AI Studio",
+  "description": "A comprehensive web-based music production suite featuring a polyphonic synthesizer, a step sequencer, real-time audio visualization, and a Gemini-powered songwriting assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
